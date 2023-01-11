@@ -1,0 +1,2 @@
+
+Bu dirverlar öncelikle kişisel kullanım için yapılmış olup bilgisayardan biligisayara kullanımları değişebilir.Bu kodlar monster tulpar T5 v19.2 ve ubuntu nun en son sürümü kullanılarak denenmiştir .Kullanılan bilgisayar ve işletim sistemine göre kodda değişiklik yapılması gerekebilir. ön gereksinim olarak python ve pythonda os kütüphanesinin yüklü olması gerekmektedir.
